@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masterclass gratuita — Maleducati Finanziari</title>
+  <meta name="description" content="Domenica 27 dicembre, in 20 minuti, ti spieghiamo un metodo semplice per organizzare le tue finanze, risparmiare e realizzare i tuoi progetti del 2027.">
+  <meta property="og:title" content="Costruiamo insieme un nuovo anno di serenità economica">
+  <meta property="og:description" content="Masterclass gratuita di Dora e Davide: domenica 27 dicembre nella tua casella mail.">
+  <meta property="og:type" content="website">
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window,document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  // In anteprima sul computer il Pixel resta spento
+  if (location.hostname !== 'localhost' && location.protocol !== 'file:') {
+  fbq('init', '1484404588815255');
+  fbq('track', 'PageView');
+  }
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1484404588815255&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- Fine Meta Pixel Code -->
+
+  <!-- Google Fonts: Antonio + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;700&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    /* ============================================================
+       BASE
+       ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    :root {
+      --mf-navy: #003a64;
+      --mf-blue: #54a2d2;
+      --mf-light: #a9cee8;
+      --mf-pale: #eef6fb;
+      --mf-white: #ffffff;
+      --mf-yellow: #f5c518;
+      --mf-font-title: 'Antonio', sans-serif;
+      --mf-font-body: 'DM Sans', sans-serif;
+    }
+    body { font-family: var(--mf-font-body); color: var(--mf-navy); background: var(--mf-white); -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    h1, h2, h3 { font-family: var(--mf-font-title); line-height: 1.12; }
+    h2 { font-size: clamp(30px, 3.8vw, 46px); text-align: center; margin-bottom: 16px; text-wrap: balance; }
+    .mf-wrap { max-width: 1080px; margin: 0 auto; }
+    .mf-cta {
+      display: inline-block; background: var(--mf-yellow); color: var(--mf-navy); font-weight: 700; font-size: 17px;
+      padding: 17px 38px; border-radius: 8px; letter-spacing: .5px; transition: background .3s ease, transform .3s ease;
+    }
+    .mf-cta:hover { background: #e0b210; transform: scale(1.02); }
+
+    /* ============================================================
+       HERO
+       ============================================================ */
+    .mf-hero { padding: 36px 24px 56px; background: linear-gradient(180deg, var(--mf-white) 0%, var(--mf-white) 62%, var(--mf-pale) 100%); }
+    .mf-hero-inner { max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 48px; align-items: start; }
+    .mf-hero-copy { min-width: 0; }
+    .mf-nastro {
+      display: inline-block; background: var(--mf-navy); color: var(--mf-white); font-size: 14px; font-weight: 600;
+      padding: 8px 28px 8px 16px; margin-bottom: 16px; clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 50%, 100% 100%, 0 100%);
+    }
+    .mf-hero h1 { font-size: clamp(34px, 4.4vw, 56px); text-transform: uppercase; margin-bottom: 16px; text-wrap: balance; }
+    .mf-hero h1 em { font-style: normal; color: var(--mf-blue); display: block; }
+    .mf-hero-subtitle { font-size: 19px; line-height: 1.55; max-width: 600px; margin-bottom: 22px; }
+
+    /* Dettagli: data, durata, dove arriva */
+    .mf-info { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+    .mf-info li { display: flex; align-items: center; gap: 8px; background: var(--mf-pale); border-radius: 100px; padding: 9px 16px; font-size: 15px; font-weight: 600; }
+    .mf-info svg { width: 20px; height: 20px; fill: none; stroke: var(--mf-blue); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+
+    /* Scena: il video della masterclass in alto, Dora e Davide sotto che lo indicano */
+    .mf-scena { position: relative; width: 100%; max-width: 700px; aspect-ratio: 700 / 474; }
+    .mf-video {
+      position: absolute; top: 0; left: 10%; width: 80%; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden;
+      background: radial-gradient(circle at 30% 20%, #0d5a94 0%, var(--mf-navy) 70%); border: 5px solid var(--mf-navy);
+      box-shadow: 0 16px 40px rgba(0, 58, 100, .22); color: var(--mf-white);
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; padding: 18px;
+    }
+    .mf-video-etichetta { font-size: 12px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--mf-yellow); }
+    .mf-video-titolo { font-family: var(--mf-font-title); font-size: clamp(18px, 2.4vw, 28px); text-transform: uppercase; line-height: 1.1; max-width: 90%; }
+    .mf-play { width: 58px; height: 58px; border-radius: 50%; background: var(--mf-yellow); display: grid; place-items: center; box-shadow: 0 6px 18px rgba(0, 0, 0, .25); }
+    .mf-play svg { width: 22px; margin-left: 4px; fill: var(--mf-navy); }
+    .mf-video-barra { position: absolute; left: 24%; right: 24%; bottom: 14px; display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--mf-light); }
+    .mf-video-barra span { flex: 1; height: 4px; border-radius: 4px; background: rgba(169, 206, 232, .35); position: relative; }
+    .mf-video-barra span::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 8%; border-radius: 4px; background: var(--mf-yellow); }
+    .mf-davide { position: absolute; bottom: 0; left: -1%; width: 31%; height: auto; }
+    .mf-dora { position: absolute; bottom: 0; right: -1%; width: 26%; height: auto; }
+
+    /* Card del form */
+    .mf-form-card { background: var(--mf-navy); border-radius: 20px; padding: 40px 34px 34px; box-shadow: 0 24px 64px rgba(0, 0, 0, .15); border-top: 8px solid var(--mf-yellow); scroll-margin-top: 24px; }
+    .mf-form-card-title { font-family: var(--mf-font-title); font-size: 28px; font-weight: 700; color: var(--mf-white); text-align: center; text-transform: uppercase; margin-bottom: 8px; }
+    .mf-form-card-sub { font-size: 15px; color: var(--mf-white); text-align: center; line-height: 1.5; margin-bottom: 26px; }
+
+    /* ============================================================
+       FORM MAILERLITE adattato al brand
+       ============================================================ */
+    .mf-form-card .ml-form-embedWrapper { background: transparent !important; border: 0 !important; padding: 0 !important; width: 100% !important; }
+    .mf-form-card .ml-form-embedContent { display: none; }
+    .mf-form-card .ml-form-fieldRow { margin: 0 0 12px; width: 100%; }
+    .mf-form-card .ml-form-fieldRow.ml-last-item { margin: 0; }
+    .mf-form-card .ml-form-fieldRow input {
+      width: 100% !important; background: #fff !important; color: var(--mf-navy) !important; border: 1px solid rgba(255, 255, 255, .3) !important;
+      border-radius: 8px !important; font: 15px var(--mf-font-body) !important; padding: 14px 16px !important;
+    }
+    .mf-form-card .ml-form-fieldRow input::placeholder { color: #a0b4c4 !important; }
+    .mf-form-card .ml-form-checkboxRow { margin: 16px 0; width: 100%; }
+    .mf-form-card .ml-form-checkboxRow label { display: flex !important; align-items: flex-start !important; gap: 8px !important; cursor: pointer; }
+    .mf-form-card .ml-form-checkboxRow input[type="checkbox"] { margin-top: 3px; width: 16px; height: 16px; min-width: 16px; accent-color: var(--mf-navy); cursor: pointer; }
+    .mf-form-card .label-description p { color: rgba(255, 255, 255, .65) !important; font-size: 11px !important; line-height: 1.55 !important; text-align: left; }
+    .mf-form-card .label-description a { color: rgba(255, 255, 255, .9) !important; text-decoration: underline; }
+    .mf-form-card .ml-form-embedSubmit button {
+      width: 100% !important; background: var(--mf-yellow) !important; color: var(--mf-navy) !important; border: 0 !important; border-radius: 8px !important;
+      font: 700 16px var(--mf-font-body) !important; letter-spacing: .5px; padding: 16px !important; cursor: pointer; transition: background .3s ease, transform .3s ease !important;
+    }
+    .mf-form-card .ml-form-embedSubmit button:hover { background: #e0b210 !important; transform: scale(1.02); }
+    .mf-form-card .ml-form-successBody { text-align: center; padding: 12px 0 4px; color: var(--mf-white); }
+    .mf-form-card .ml-form-successBody h4 { font: 700 30px var(--mf-font-title); color: var(--mf-yellow); margin-bottom: 10px; }
+    .mf-form-card .ml-form-successBody p { font-size: 16px; line-height: 1.55; margin-bottom: 10px; }
+    .ml-error input { border-color: #ff6b6b !important; }
+    .ml-error .label-description p { color: #ffb3b3 !important; }
+    .ml-form-embedSubmitLoad { display: inline-block; width: 20px; height: 20px; }
+    .ml-form-embedSubmitLoad::after { content: ""; display: block; width: 11px; height: 11px; margin: 1px; border-radius: 50%; border: 4px solid var(--mf-navy); border-color: var(--mf-navy) var(--mf-navy) var(--mf-navy) transparent; animation: mf-gira 1.2s linear infinite; }
+    @keyframes mf-gira { to { transform: rotate(360deg); } }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); }
+
+    /* ============================================================
+       TI RICONOSCI?
+       ============================================================ */
+    .mf-riconosci { background: var(--mf-pale); padding: 64px 24px 72px; }
+    .mf-riconosci-grid { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 36px; }
+    .mf-riconosci-grid li { background: var(--mf-white); border-radius: 16px; padding: 26px 22px; font-size: 17px; font-weight: 500; line-height: 1.5; border-top: 5px solid var(--mf-blue); }
+    .mf-riconosci-grid svg { display: block; width: 36px; height: 36px; margin-bottom: 12px; fill: none; stroke: var(--mf-blue); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+
+    /* ============================================================
+       NON È COLPA TUA
+       ============================================================ */
+    .mf-colpa { background: var(--mf-navy); color: var(--mf-white); padding: 72px 24px; text-align: center; }
+    .mf-colpa h2 { color: var(--mf-yellow); }
+    .mf-colpa p { max-width: 640px; margin: 0 auto; font-size: 21px; line-height: 1.6; text-wrap: balance; }
+
+    /* ============================================================
+       COSA FACCIAMO INSIEME
+       ============================================================ */
+    .mf-aiutiamo { padding: 72px 24px; text-align: center; }
+    .mf-aiutiamo-grid { list-style: none; display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; margin: 40px 0 36px; text-align: left; }
+    .mf-aiutiamo-grid li { grid-column: span 2; display: flex; gap: 14px; align-items: center; background: var(--mf-pale); border-radius: 14px; padding: 20px 20px; font-size: 18px; font-weight: 600; line-height: 1.35; }
+    .mf-aiutiamo-grid li:nth-child(4) { grid-column: 2 / span 2; }
+    .mf-aiutiamo-grid svg { width: 40px; height: 40px; flex-shrink: 0; padding: 8px; border-radius: 50%; background: var(--mf-navy); fill: none; stroke: var(--mf-yellow); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+
+    /* ============================================================
+       CHI SIAMO
+       ============================================================ */
+    .mf-chisiamo { background: var(--mf-navy); padding: 72px 24px; }
+    .mf-chisiamo-inner { max-width: 1040px; margin: 0 auto; display: grid; grid-template-columns: 1fr 400px; gap: 64px; align-items: center; }
+    .mf-chisiamo h2 { color: var(--mf-yellow); text-align: left; margin-bottom: 24px; }
+    .mf-chisiamo p { font-size: 16px; color: var(--mf-white); line-height: 1.75; margin-bottom: 16px; }
+    .mf-chisiamo-badge { display: inline-flex; gap: 8px; background: var(--mf-yellow); color: var(--mf-navy); font-size: 13px; font-weight: 700; padding: 10px 18px; border-radius: 100px; margin-top: 8px; }
+    .mf-chisiamo-foto img { width: 100%; border-radius: 20px; box-shadow: 0 12px 40px rgba(0, 0, 0, .25); }
+
+    /* ============================================================
+       DOMANDE FREQUENTI
+       ============================================================ */
+    .mf-faq { background: var(--mf-pale); padding: 72px 24px; }
+    .mf-faq-list { max-width: 720px; margin: 36px auto 0; display: grid; gap: 14px; }
+    .mf-faq-item { background: var(--mf-white); border-radius: 14px; padding: 22px 26px; }
+    .mf-faq-item h3 { font-size: 23px; margin-bottom: 6px; }
+    .mf-faq-item p { font-size: 17px; line-height: 1.6; }
+
+    /* ============================================================
+       CHIUSURA
+       ============================================================ */
+    .mf-chiusura { padding: 72px 24px; text-align: center; }
+    .mf-chiusura p { font-size: 19px; line-height: 1.6; max-width: 560px; margin: 0 auto 26px; }
+
+    .mf-footer { background: var(--mf-navy); padding: 28px 24px; text-align: center; }
+    .mf-footer p { font-size: 12px; color: rgba(169, 206, 232, .6); line-height: 2; }
+    .mf-footer strong { color: rgba(169, 206, 232, .85); font-size: 13px; }
+
+    /* ============================================================
+       RESPONSIVE
+       ============================================================ */
+    @media (max-width: 1000px) {
+      .mf-hero-inner { grid-template-columns: minmax(0, 1fr) 340px; gap: 32px; }
+      .mf-riconosci-grid { grid-template-columns: repeat(2, 1fr); }
+      .mf-aiutiamo-grid { grid-template-columns: repeat(2, 1fr); }
+      .mf-aiutiamo-grid li, .mf-aiutiamo-grid li:nth-child(4) { grid-column: auto; }
+      .mf-aiutiamo-grid li:nth-child(5) { grid-column: 1 / -1; max-width: 50%; margin: 0 auto; }
+    }
+    @media (max-width: 860px) {
+      .mf-hero { padding: 24px 20px 48px; }
+      .mf-hero-inner { grid-template-columns: minmax(0, 1fr); gap: 0; }
+      .mf-hero h1 { font-size: 34px; }
+      .mf-hero-subtitle { font-size: 17px; }
+      .mf-scena { margin: 0 auto; aspect-ratio: 700 / 520; }
+      .mf-video { left: 0; width: 100%; border-width: 3px; }
+      .mf-form-card { margin: 36px auto 0; max-width: 480px; width: 100%; padding: 32px 24px 28px; }
+      .mf-chisiamo-inner { grid-template-columns: 1fr; gap: 36px; }
+      .mf-chisiamo-foto { max-width: 400px; margin: 0 auto; width: 100%; }
+    }
+    @media (max-width: 600px) {
+      .mf-riconosci-grid, .mf-aiutiamo-grid { grid-template-columns: 1fr; }
+      .mf-aiutiamo-grid li:nth-child(5) { max-width: none; }
+      .mf-riconosci, .mf-colpa, .mf-aiutiamo, .mf-chisiamo, .mf-faq, .mf-chiusura { padding: 52px 20px; }
+      .mf-colpa p { font-size: 18px; }
+      .mf-info li { font-size: 14px; }
+      .mf-play { width: 44px; height: 44px; }
+      .mf-play svg { width: 17px; }
+      .mf-video { gap: 6px; }
+      .mf-video-etichetta { font-size: 10px; letter-spacing: 2px; }
+    }
+  </style>
+
+  <!-- Iubenda Cookie Solution -->
+  <script type="text/javascript">
+    var _iub = _iub || [];
+    _iub.csConfiguration = {
+      "siteId": 3720615,
+      "cookiePolicyId": 77626781,
+      "banner": {
+        "backgroundColor": "#ffffff",
+        "textColor": "#003a64",
+        "acceptButtonColor": "#54a2d2",
+        "acceptButtonCaptionColor": "#ffffff",
+        "customizeButtonColor": "#ffffff",
+        "customizeButtonCaptionColor": "#003a64",
+        "customizeButtonBorder": "1px solid #003a64"
+      }
+    };
+    _iub.csLangConfiguration = {"it":{"cookiePolicyId":77626781}};
+  </script>
+  <script type="text/javascript" src="https://cs.iubenda.com/autoblocking/3720615.js"></script>
+  <script type="text/javascript" src="//cdn.iubenda.com/cs/iubenda_cs.js" charset="UTF-8" async></script>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       HERO + FORM
+       ============================================================ -->
+  <section class="mf-hero">
+    <div class="mf-hero-inner">
+
+      <div class="mf-hero-copy">
+        <span class="mf-nastro">Masterclass gratuita · domenica 27 dicembre</span>
+        <h1>Costruiamo insieme un nuovo anno <em>di serenità economica</em></h1>
+        <p class="mf-hero-subtitle">Domenica 27 dicembre, in 20 minuti, ti spieghiamo un metodo semplice per organizzare le tue finanze, risparmiare e realizzare i tuoi progetti del 2027.</p>
+
+        <ul class="mf-info">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Domenica 27 dicembre</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>20 minuti</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Nella tua mail alle 18</li>
+        </ul>
+
+        <!-- Dora e Davide che indicano la masterclass -->
+        <div class="mf-scena">
+          <div class="mf-video" aria-hidden="true">
+            <span class="mf-video-etichetta">Masterclass gratuita</span>
+            <span class="mf-video-titolo">Un nuovo anno di serenità economica</span>
+            <span class="mf-play"><svg viewBox="0 0 20 22"><path d="M0 0 20 11 0 22Z"/></svg></span>
+            <span class="mf-video-barra"><span></span></span>
+          </div>
+          <img class="mf-davide" src="davide.webp" width="515" height="578" alt="Davide indica la masterclass">
+          <img class="mf-dora" src="dora.webp" width="440" height="613" alt="Dora indica la masterclass">
+        </div>
+      </div>
+
+      <!-- Card Form -->
+      <div class="mf-form-card" id="form">
+        <div class="mf-form-card-title">Riserva il tuo posto</div>
+        <p class="mf-form-card-sub">La masterclass è gratuita e arriva nella tua casella mail</p>
+
+        <!-- FORM MAILERLITE "Optin masterclass" (id 49822200) -->
+        <div id="mlb2-49822200" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49822200">
+          <div class="ml-form-align-center">
+            <div class="ml-form-embedWrapper embedForm">
+              <div class="ml-form-embedBody ml-form-embedBodyDefault row-form">
+                <div class="ml-form-embedContent"><h4></h4><p><br></p></div>
+                <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/944524/forms/206567113790326501/subscribe" data-code="" method="post" target="_blank">
+                  <div class="ml-form-formContent">
+                    <div class="ml-form-fieldRow">
+                      <div class="ml-field-group ml-field-name ml-validate-required">
+                        <input aria-label="Nome" aria-required="true" type="text" class="form-control" name="fields[name]" placeholder="Il tuo Nome" autocomplete="given-name">
+                      </div>
+                    </div>
+                    <div class="ml-form-fieldRow ml-last-item">
+                      <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+                        <input aria-label="Email" aria-required="true" type="email" class="form-control" name="fields[email]" placeholder="La Tua Migliore Email" autocomplete="email">
+                      </div>
+                    </div>
+                  </div>
+                  <div class="ml-form-checkboxRow ml-validate-required">
+                    <label class="checkbox">
+                      <input type="checkbox">
+                      <div class="label-description">
+                        <p>Ho letto e accetto la normativa sulla <a href="https://www.iubenda.com/privacy-policy/77626781" target="_blank" rel="noopener">Privacy Policy</a> per ricevere la masterclass e altri contenuti, anche in collaborazione con partner selezionati.</p>
+                      </div>
+                    </label>
+                  </div>
+                  <input type="hidden" name="ml-submit" value="1">
+                  <div class="ml-form-embedSubmit">
+                    <button type="submit" class="primary">VOGLIO RICEVERE LA MASTERCLASS</button>
+                    <button disabled="disabled" style="display: none;" type="button" class="loading">
+                      <div class="ml-form-embedSubmitLoad"></div>
+                      <span class="sr-only">Caricamento...</span>
+                    </button>
+                  </div>
+                  <input type="hidden" name="anticsrf" value="true">
+                </form>
+              </div>
+              <div class="ml-form-successBody row-success" style="display: none">
+                <div class="ml-form-successContent">
+                  <h4>Perfetto!</h4>
+                  <p>A breve riceverai una mail di conferma.<br>Se non dovessi riceverla prova a controllare nella casella SPAM, o se hai GMAIL nella casella PROMOZIONI.</p>
+                  <p>A volte per errore la mail può finire in una di queste caselle.</p>
+                  <p>A presto<br>Dora e Davide</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- / FORM MAILERLITE -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TI RICONOSCI?
+       ============================================================ -->
+  <section class="mf-riconosci">
+    <div class="mf-wrap">
+      <h2>Ti riconosci?</h2>
+      <ul class="mf-riconosci-grid">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="13" rx="2"/><circle cx="12" cy="12.5" r="2.5"/><path d="M6 6V4h12v2"/></svg>Lavori, ma non risparmi quanto vorresti</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9zM6 6h12v15H6z"/><path d="M9 12h6M9 16h3"/></svg>Provi a stare dietro ai conti, ma ti sfugge sempre qualcosa</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10Z"/></svg>Vorresti fare tante cose, ma i soldi non bastano mai</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20Z"/><path d="M12 10v4M12 17.5v.5"/></svg>Le spese impreviste ti rovinano sempre i piani</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       NON È COLPA TUA
+       ============================================================ -->
+  <section class="mf-colpa">
+    <div class="mf-wrap">
+      <h2>Non è colpa tua</h2>
+      <p>Ti manca solo un metodo che funzioni nella vita vera e che puoi applicare in 20 minuti alla settimana.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       COSA FACCIAMO INSIEME
+       ============================================================ -->
+  <section class="mf-aiutiamo">
+    <div class="mf-wrap">
+      <h2>Durante la masterclass ti aiutiamo a</h2>
+      <ul class="mf-aiutiamo-grid">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Costruire il tuo piano d’azione per il 2027</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 15h3"/></svg>Organizzare le spese mensili e le spese future</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6Z"/></svg>Proteggerti dalle spese impreviste</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17 9 11l4 4 8-8M15 7h6v6"/></svg>Risparmiare in modo costante</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>Stabilire e raggiungere i tuoi obiettivi</li>
+      </ul>
+      <a class="mf-cta" href="#form">VOGLIO PARTECIPARE</a>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CHI SIAMO
+       ============================================================ -->
+  <section class="mf-chisiamo">
+    <div class="mf-chisiamo-inner">
+      <div>
+        <h2>Chi siamo</h2>
+        <p>Siamo Dora e Davide, educatori finanziari AIEF e autori del libro <em>"Maleducati Finanziari"</em>.</p>
+        <img src="foto-libro.jpg" width="377" height="532" alt="Libro Maleducati Finanziari" style="width:140px;height:auto;border-radius:8px;margin:16px auto;">
+        <p>10 anni fa cercavamo un metodo semplice per gestire le nostre entrate, le nostre spese e risparmiare tutti i mesi. Ne abbiamo provati tanti, ma nessuno ci convinceva davvero.</p>
+        <p>Così abbiamo usato i nostri studi e le nostre competenze per costruircelo da soli.</p>
+        <p>E quando ci siamo resi conto che funziona davvero, abbiamo iniziato a insegnarlo a chi ne aveva bisogno, perché purtroppo in Italia nessuno fa educazione finanziaria applicata alla vita di tutti i giorni.</p>
+        <p>Oggi quasi 100 mila persone seguono i nostri consigli sui social network e molte di queste ci ringraziano quotidianamente per come è migliorata la loro vita grazie al nostro metodo.</p>
+        <p>Se anche tu vuoi costruire un presente e un futuro di serenità economica, nella Masterclass ti spieghiamo passo dopo passo come fare.</p>
+        <div class="mf-chisiamo-badge">&#9734; Educatori Finanziari Certificati AIEF</div>
+      </div>
+      <div class="mf-chisiamo-foto">
+        <img src="foto-dora-davide.png" width="440" height="440" alt="Dora e Davide — Maleducati Finanziari">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DOMANDE FREQUENTI
+       ============================================================ -->
+  <section class="mf-faq">
+    <div class="mf-wrap">
+      <h2>Domande frequenti</h2>
+      <div class="mf-faq-list">
+        <div class="mf-faq-item"><h3>Quanto costa?</h3><p>È gratuita.</p></div>
+        <div class="mf-faq-item"><h3>Quanto tempo ho per guardarla?</h3><p>48 ore: dalle 18 di domenica 27 alle 18 di martedì 29 dicembre.</p></div>
+        <div class="mf-faq-item"><h3>Va bene anche per chi ha la partita IVA?</h3><p>Assolutamente sì.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CHIUSURA
+       ============================================================ -->
+  <section class="mf-chiusura">
+    <div class="mf-wrap">
+      <h2>Comincia il 2027 con le idee chiare</h2>
+      <p>Domenica 27 dicembre alle 18 la masterclass arriva nella tua casella mail.</p>
+      <a class="mf-cta" href="#form">RISERVA IL TUO POSTO</a>
+    </div>
+  </section>
+
+  <footer class="mf-footer">
+    <p><strong>Maleducati Finanziari</strong><br>Partita IVA: 13069380015 &mdash; Via Cardinale Maurilio Fossati 20, 10141 Torino (TO)</p>
+  </footer>
+
+  <script>
+    // Iscrizione riuscita: mostra il messaggio finale e conta il contatto su Meta
+    function ml_webform_success_49822200() {
+      document.querySelector('.ml-subscribe-form-49822200 .row-form').style.display = 'none';
+      document.querySelector('.ml-subscribe-form-49822200 .row-success').style.display = 'block';
+      if (window.fbq && location.hostname !== 'localhost' && location.protocol !== 'file:') fbq('track', 'Lead');
+    }
+  </script>
+  <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v6332a7a4d14b62ac7a934a2e54b967a2" type="text/javascript"></script>
+  <script>
+    fetch("https://assets.mailerlite.com/jsonp/944524/forms/206567113790326501/takel")
+  </script>
+
+</body>
+</html>
