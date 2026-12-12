@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Masterclass gratuita — Maleducati Finanziari</title>
-  <meta name="description" content="Domenica 27 dicembre, in 20 minuti, ti spieghiamo un metodo semplice per organizzare le tue finanze, risparmiare e realizzare i tuoi progetti del 2027.">
-  <meta property="og:title" content="Costruiamo insieme un nuovo anno di serenità economica">
+  <meta name="description" content="Domenica 27 dicembre, in 20 minuti, costruiamo insieme il tuo piano per il 2027: un metodo semplice per organizzare le spese, risparmiare tutti i mesi e spendere senza sensi di colpa per le cose che ami.">
+  <meta property="og:title" content="Come trovare l'equilibrio perfetto tra risparmiare e godersi la vita">
   <meta property="og:description" content="Masterclass gratuita di Dora e Davide: domenica 27 dicembre nella tua casella mail.">
   <meta property="og:type" content="website">
 
@@ -90,7 +90,7 @@
       display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; padding: 18px;
     }
     .mf-video-etichetta { font-size: 12px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--mf-yellow); }
-    .mf-video-titolo { font-family: var(--mf-font-title); font-size: clamp(18px, 2.4vw, 28px); text-transform: uppercase; line-height: 1.1; max-width: 90%; }
+    .mf-video-titolo { font-family: var(--mf-font-title); font-size: clamp(18px, 2.4vw, 28px); text-transform: uppercase; line-height: 1.1; max-width: 90%; text-wrap: balance; }
     .mf-play { width: 58px; height: 58px; border-radius: 50%; background: var(--mf-yellow); display: grid; place-items: center; box-shadow: 0 6px 18px rgba(0, 0, 0, .25); }
     .mf-play svg { width: 22px; margin-left: 4px; fill: var(--mf-navy); }
     .mf-video-barra { position: absolute; left: 24%; right: 24%; bottom: 14px; display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--mf-light); }
@@ -140,7 +140,7 @@
        TI RICONOSCI?
        ============================================================ */
     .mf-riconosci { background: var(--mf-pale); padding: 64px 24px 72px; }
-    .mf-riconosci-grid { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 36px; }
+    .mf-riconosci-grid { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 36px; }
     .mf-riconosci-grid li { background: var(--mf-white); border-radius: 16px; padding: 26px 22px; font-size: 17px; font-weight: 500; line-height: 1.5; border-top: 5px solid var(--mf-blue); }
     .mf-riconosci-grid svg { display: block; width: 36px; height: 36px; margin-bottom: 12px; fill: none; stroke: var(--mf-blue); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 
@@ -157,7 +157,6 @@
     .mf-aiutiamo { padding: 72px 24px; text-align: center; }
     .mf-aiutiamo-grid { list-style: none; display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; margin: 40px 0 36px; text-align: left; }
     .mf-aiutiamo-grid li { grid-column: span 2; display: flex; gap: 14px; align-items: center; background: var(--mf-pale); border-radius: 14px; padding: 20px 20px; font-size: 18px; font-weight: 600; line-height: 1.35; }
-    .mf-aiutiamo-grid li:nth-child(4) { grid-column: 2 / span 2; }
     .mf-aiutiamo-grid svg { width: 40px; height: 40px; flex-shrink: 0; padding: 8px; border-radius: 50%; background: var(--mf-navy); fill: none; stroke: var(--mf-yellow); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 
     /* ============================================================
@@ -194,10 +193,8 @@
        ============================================================ */
     @media (max-width: 1000px) {
       .mf-hero-inner { grid-template-columns: minmax(0, 1fr) 340px; gap: 32px; }
-      .mf-riconosci-grid { grid-template-columns: repeat(2, 1fr); }
       .mf-aiutiamo-grid { grid-template-columns: repeat(2, 1fr); }
-      .mf-aiutiamo-grid li, .mf-aiutiamo-grid li:nth-child(4) { grid-column: auto; }
-      .mf-aiutiamo-grid li:nth-child(5) { grid-column: 1 / -1; max-width: 50%; margin: 0 auto; }
+      .mf-aiutiamo-grid li { grid-column: auto; }
     }
     @media (max-width: 860px) {
       .mf-hero { padding: 24px 20px 48px; }
@@ -212,7 +209,6 @@
     }
     @media (max-width: 600px) {
       .mf-riconosci-grid, .mf-aiutiamo-grid { grid-template-columns: 1fr; }
-      .mf-aiutiamo-grid li:nth-child(5) { max-width: none; }
       .mf-riconosci, .mf-colpa, .mf-aiutiamo, .mf-chisiamo, .mf-faq, .mf-chiusura { padding: 52px 20px; }
       .mf-colpa p { font-size: 18px; }
       .mf-info li { font-size: 14px; }
@@ -255,8 +251,8 @@
 
       <div class="mf-hero-copy">
         <span class="mf-nastro">Masterclass gratuita · domenica 27 dicembre</span>
-        <h1>Costruiamo insieme un nuovo anno <em>di serenità economica</em></h1>
-        <p class="mf-hero-subtitle">Domenica 27 dicembre, in 20 minuti, ti spieghiamo un metodo semplice per organizzare le tue finanze, risparmiare e realizzare i tuoi progetti del 2027.</p>
+        <h1>Come trovare l’equilibrio perfetto <em>tra risparmiare e godersi la vita</em></h1>
+        <p class="mf-hero-subtitle">Domenica 27 dicembre, in 20 minuti, costruiamo insieme il tuo piano per il 2027: un metodo semplice per organizzare le spese, risparmiare tutti i mesi e spendere senza sensi di colpa per le cose che ami.</p>
 
         <ul class="mf-info">
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Domenica 27 dicembre</li>
@@ -268,7 +264,7 @@
         <div class="mf-scena">
           <div class="mf-video" aria-hidden="true">
             <span class="mf-video-etichetta">Masterclass gratuita</span>
-            <span class="mf-video-titolo">Un nuovo anno di serenità economica</span>
+            <span class="mf-video-titolo">L’equilibrio tra risparmiare e godersi la vita</span>
             <span class="mf-play"><svg viewBox="0 0 20 22"><path d="M0 0 20 11 0 22Z"/></svg></span>
             <span class="mf-video-barra"><span></span></span>
           </div>
@@ -344,10 +340,9 @@
     <div class="mf-wrap">
       <h2>Ti riconosci?</h2>
       <ul class="mf-riconosci-grid">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="13" rx="2"/><circle cx="12" cy="12.5" r="2.5"/><path d="M6 6V4h12v2"/></svg>Lavori, ma non risparmi quanto vorresti</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9zM6 6h12v15H6z"/><path d="M9 12h6M9 16h3"/></svg>Provi a stare dietro ai conti, ma ti sfugge sempre qualcosa</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10Z"/></svg>Vorresti fare tante cose, ma i soldi non bastano mai</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20Z"/><path d="M12 10v4M12 17.5v.5"/></svg>Le spese impreviste ti rovinano sempre i piani</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="13" rx="2"/><circle cx="12" cy="12.5" r="2.5"/><path d="M6 6V4h12v2"/></svg>Lavori tanto, ma non risparmi quanto vorresti</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7ZM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7Z"/></svg>Quando ti concedi uno sfizio, ti senti pure in colpa</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10Z"/></svg>Hai tanti progetti, ma i soldi non bastano mai</li>
       </ul>
     </div>
   </section>
@@ -358,7 +353,7 @@
   <section class="mf-colpa">
     <div class="mf-wrap">
       <h2>Non è colpa tua</h2>
-      <p>Ti manca solo un metodo che funzioni nella vita vera e che puoi applicare in 20 minuti alla settimana.</p>
+      <p>Ti serve solo un metodo che ti permetta di goderti la vita e costruire la tua serenità economica per oggi e domani. Un metodo che funziona nella vita vera e che puoi applicare in 20 minuti alla settimana.</p>
     </div>
   </section>
 
@@ -374,6 +369,7 @@
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6Z"/></svg>Proteggerti dalle spese impreviste</li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17 9 11l4 4 8-8M15 7h6v6"/></svg>Risparmiare in modo costante</li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>Stabilire e raggiungere i tuoi obiettivi</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10Z"/></svg>Spendere per le cose che ami senza sensi di colpa</li>
       </ul>
       <a class="mf-cta" href="#form">VOGLIO RICEVERE LA MASTERCLASS</a>
     </div>
@@ -392,7 +388,7 @@
         <p>Così abbiamo usato i nostri studi e le nostre competenze per costruircelo da soli.</p>
         <p>E quando ci siamo resi conto che funziona davvero, abbiamo iniziato a insegnarlo a chi ne aveva bisogno, perché purtroppo in Italia nessuno fa educazione finanziaria applicata alla vita di tutti i giorni.</p>
         <p>Oggi quasi 100 mila persone seguono i nostri consigli sui social network e molte di queste ci ringraziano quotidianamente per come è migliorata la loro vita grazie al nostro metodo.</p>
-        <p>Se anche tu vuoi costruire un presente e un futuro di serenità economica, nella Masterclass ti spieghiamo passo dopo passo come fare.</p>
+        <p>Se anche tu vuoi risparmiare senza rinunciare a goderti la vita, nella Masterclass ti spieghiamo passo dopo passo come fare.</p>
         <div class="mf-chisiamo-badge">&#9734; Educatori Finanziari Certificati AIEF</div>
       </div>
       <div class="mf-chisiamo-foto">
@@ -420,7 +416,7 @@
        ============================================================ -->
   <section class="mf-chiusura">
     <div class="mf-wrap">
-      <h2>Comincia il 2027 con le idee chiare</h2>
+      <h2>Il tuo 2027 in equilibrio</h2>
       <p>Domenica 27 dicembre alle 18 la masterclass arriva nella tua casella mail.</p>
       <a class="mf-cta" href="#form">VOGLIO RICEVERE LA MASTERCLASS</a>
     </div>
